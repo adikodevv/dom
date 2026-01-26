@@ -1,0 +1,125 @@
+.main {
+  display: flex;
+  justify-content: space-between;
+}
+
+.main h5 {
+  padding-left: 40px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.main-h5 {
+  display: flex;
+  gap: 20px;
+  padding-left: 70px;
+}
+
+.main-img img {
+  padding-left: 40px;
+  width: 1460px;
+  height: 800;
+}
+
+.project-img {
+  display: flex;
+  gap: 60px;
+  padding-left: 40px;
+}
+.project-img img {
+  width: 710px;
+  height: 400px;
+}
+
+.project-h5 h5 {
+  padding-left: 40px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.village {
+  display: flex;
+}
+
+.villages h5 {
+  padding-left: 90px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.villages img {
+  padding-left: 40px;
+  gap: 60px;
+  width: 710px;
+  height: 400px;
+}
+
+.franklin h5 {
+  padding-left: 120px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.franklin img {
+  padding-left: 40px;
+  gap: 60px;
+  width: 710px;
+  height: 400px;
+}
+
+.main2 {
+  display: flex;
+}
+
+.main2 img {
+  width: 710px;
+  height: 400px;
+  padding-left: 40px;
+}
+
+.main2 h5 {
+  font-size: 23px;
+  font-weight: 400;
+  padding-left: 100px;
+}
+
+.martin {
+  display: flex;
+}
+
+.martin h5 {
+  font-size: 23px;
+  font-weight: 400;
+  padding-left: 100px;
+}
+
+.main3 h5 {
+  padding-left: 210px;
+}
+
+.martin img {
+  width: 710px;
+  height: 400px;
+  padding-left: 40px;
+}
+
+.houston {
+  display: flex;
+}
+
+.houston h5 {
+  padding-left: 95px;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.hills h5 {
+  padding-left: 210px;
+}
+
+.houston img {
+  width: 710px;
+  height: 400px;
+  padding-left: 40px;
+}
+
